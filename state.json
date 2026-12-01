@@ -1,8 +1,8 @@
 {
- "rev": 1796031817749,
+ "rev": 1796118822954,
  "data": {
   "abelonStatus:adhoc-finding-marek": "active",
-  "abelonCurrentState": "{\"scene\": \"act1-assassination\", \"combatGuide\": \"cg-assassination\", \"status\": \"Mid-fight at the Shallow Tuber, in the room next door: Alric Venn is dead, Jenok has Coll grappled (he saw everything), and Danzel is up next in round 3. Oskar is drinking at the bar under Danzel's Suggestion. The party's plan: deal with Coll, frame Oskar with his own dagger, and leave Tallowhaven tonight.\", \"inMotion\": [{\"text\": \"Coll Tallis grappled by Jenok and a witness to Alric's death. Re-pick his own stat block (Coll Tallis, CR 3) before play\", \"link\": \"cg-assassination\"}, {\"text\": \"Seva's job (Oskar out of the negotiations) not done: Oskar is alive, and Seva expects the party in the morning\", \"link\": \"act1-assassination\"}, {\"text\": \"Oskar owes Danzel 100gp (Danzel kept the two +1 daggers) and expects him in the morning\", \"link\": \"act1-assassination\"}, {\"text\": \"The \\\"M D P\\\" note from Oskar's desk. Party guesses: Morford Price, Edvar Crost, Marek\"}, {\"text\": \"Wren is attuned to the box and carries 1 Rot stack. Tenok's hour with the ring: nothing\", \"link\": \"act1-everbloom-shrine\"}, {\"text\": \"The party has the ledger (Costin thinks not). Jenok wants into the catacombs; likely lapses if they flee tonight\", \"link\": \"act1-catacombs-1\"}, {\"text\": \"Leaving town: Night 0 of the road to Crossroads, and Kal joins as a cart stowaway\", \"link\": \"bridge-night0\"}, {\"text\": \"Arjay's killers: the party suspects Devrin and Tobin; Jenok also blames Oskar by proxy\", \"link\": \"act1-devrin-pursuit\"}]}",
+  "abelonCurrentState": "{\"scene\": \"act1-catacombs-3\", \"combatGuide\": \"cg-rot-monstrosity\", \"status\": \"Everbloom catacombs, floor 3, party split: Tenok, Danzel and Kal in the left room (struck-out tablet found); Jenok and An on the right stairs, not yet described. Floor 3's Dregs and Skulkers are still to come.\", \"inMotion\": [{\"text\": \"Danzel holds Adelina's page 3 (Removing?) unread to the table; pages 1, 2, 4 and 5 read\", \"link\": \"act1-catacombs-3\"}, {\"text\": \"Tenok is attuned to the Quietus Box; An wears the ring, not attuned, warming with depth (floor 4 altar)\", \"link\": \"act1-catacombs-4\"}, {\"text\": \"Kal joined (Kaia); Wren left with 1 Rot stack\", \"link\": \"log-last-recap\"}, {\"text\": \"Left behind: Alric and Coll dead, Oskar framed; Tam and Sioned saw them go\", \"link\": \"log-last-recap\"}, {\"text\": \"Party is close to the next level (not yet awarded)\"}, {\"text\": \"Next after the catacombs: the road to Crossroads\", \"link\": \"bridge-overview\"}]}",
   "abelonStatus:act1-coppervine": "complete",
   "abelonStatus:act1-devrin-pursuit": "failed",
   "abelonStatus:act1-star-raven": "complete",
@@ -23,8 +23,10 @@
   "abelonStatus:act1-starling": "complete",
   "abelonStatus:act1-warehouses": "declined",
   "abelonStatus:act1-wolf-ambush": "complete",
-  "abelonStatus:act1-catacombs-1": "active",
+  "abelonStatus:act1-catacombs-1": "complete",
   "abelonStatus:act1-everbloom-shrine": "active",
-  "abelonStatus:act1-assassination": "active"
+  "abelonStatus:act1-assassination": "complete",
+  "abelonStatus:act1-catacombs-2": "complete",
+  "abelonStatus:act1-catacombs-3": "active"
  }
 }
