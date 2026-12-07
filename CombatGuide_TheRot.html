@@ -76,6 +76,20 @@
   .terrain-name{font-family:'Cinzel',serif;font-size:12px;color:var(--ink);margin-right:6px;}
 
   footer{margin-top:1.5rem;padding-top:.75rem;border-top:.5px solid var(--rule-faint);font-size:11px;font-style:italic;color:var(--ink3);text-align:center;}
+
+  .glance-rot { margin: 0 0 1.4rem; }
+  .glance-rot h2 { font-family: 'Cinzel', serif; font-size: 13px; font-weight: 600; color: var(--accent); letter-spacing: .08em; text-transform: uppercase; margin: 1.2rem 0 .5rem; }
+  .glance-rot p.note { font-size: 13px; color: var(--ink3); font-style: italic; margin: .3rem 0 .6rem; }
+  .rt-wrap { overflow-x: auto; border: .5px solid var(--rule); border-radius: 6px; margin-bottom: .6rem; }
+  table.rt { width: 100%; border-collapse: collapse; font-size: 14px; }
+  table.rt th { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); text-align: left; padding: 8px 10px; background: var(--bg2); border-bottom: .5px solid var(--rule); white-space: nowrap; }
+  table.rt td { padding: 7px 10px; border-bottom: .5px solid var(--rule-faint); vertical-align: top; }
+  table.rt tr:last-child td { border-bottom: none; }
+  table.rt td.n { font-family: 'Cinzel', serif; color: var(--ink2); white-space: nowrap; }
+  table.rt td.dc { text-align: center; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  table.rt th.dc { text-align: center; }
+  table.rt tr.beyond td { background: var(--red-bg); color: var(--red-text); }
+  table.rt td.hi { color: var(--red-text); }
 </style>
 </head>
 <body>
@@ -226,6 +240,24 @@
 <!-- ABELON-NAV-END -->
 <h1>Combat Reference — The Rot</h1>
 <div class="subtitle">Four tiers of accumulated decay — they spread rather than kill — October 2026 rules</div>
+
+
+<div class="glance-rot">
+  <h2>At a glance: stacks</h2>
+  <div class="rt-wrap"><table class="rt"><tr><th>Stack</th><th>Score</th><th>What the body feels (narrate this)</th></tr><tr><td class="n">1</td><td class="n">Strength −2</td><td>Weaker, aching, slower. Speed −10 ft from now on.</td></tr><tr><td class="n">2</td><td class="n">Dexterity −2</td><td>Dulled reflexes.</td></tr><tr><td class="n">3</td><td class="n">Constitution −2</td><td>Sick, churning stomach, everything smells and tastes wrong, headache. (Con saves get harder from here.)</td></tr><tr><td class="n">4</td><td class="n">Intelligence −2</td><td>Can't focus, the mind slows, starts to worry.</td></tr><tr><td class="n">5</td><td class="n">Wisdom −2</td><td>Judgement slipping, panic, aware they can't take much more.</td></tr><tr><td class="n">6</td><td class="n">Charisma −2</td><td>Fear and fury: the player shouts and hollers for attention and help. Just −2 Cha, no extra rule.</td></tr><tr class="beyond"><td class="n">7+</td><td class="n">—</td><td>Any further infestation drops them to 0 HP (normal dying). Recovering without magical healing leaves them at 6.</td></tr></table></div>
+  <p class="note">Each stack lowers one score by 2, in this order. Modifiers, saves, attacks, AC and HP follow the score. Rest removes nothing. Any magical healing removes every stack at once and expels one dead Rot Dreg. Part-deified beings never gain stacks.</p>
+
+  <h2>At a glance: the save</h2>
+  <p class="note">Constitution save. Find the source, then the column for stacks already held. Several sources at once: use the highest.</p>
+  <div class="rt-wrap"><table class="rt"><tr><th>Source</th><th class="dc">0</th><th class="dc">1</th><th class="dc">2</th><th class="dc">3</th><th class="dc">4</th><th class="dc">5</th></tr><tr><td class="n">Blood, residue, a contaminated object, striking a seal barehanded</td><td class="dc">10</td><td class="dc">11</td><td class="dc">12</td><td class="dc">13</td><td class="dc">14</td><td class="dc">15</td></tr><tr><td class="n">Rot Dreg</td><td class="dc">10</td><td class="dc">11</td><td class="dc">12</td><td class="dc">13</td><td class="dc">14</td><td class="dc">15</td></tr><tr><td class="n">Rot Skulker</td><td class="dc">12</td><td class="dc">13</td><td class="dc">14</td><td class="dc">15</td><td class="dc">16</td><td class="dc">17</td></tr><tr><td class="n">Submerged below the waist</td><td class="dc">12</td><td class="dc">13</td><td class="dc">14</td><td class="dc">15</td><td class="dc">16</td><td class="dc">17</td></tr><tr><td class="n">Rot Beast</td><td class="dc">14</td><td class="dc">15</td><td class="dc">16</td><td class="dc">17</td><td class="dc">18</td><td class="dc">19</td></tr><tr><td class="n">Submerged waist to head</td><td class="dc">14</td><td class="dc">15</td><td class="dc">16</td><td class="dc">17</td><td class="dc">18</td><td class="dc">19</td></tr><tr><td class="n">Rot Monstrosity</td><td class="dc">17</td><td class="dc">18</td><td class="dc">19</td><td class="dc">20</td><td class="dc">21</td><td class="dc">22</td></tr><tr><td class="n">Fully under</td><td class="dc">17</td><td class="dc">18</td><td class="dc">19</td><td class="dc">20</td><td class="dc">21</td><td class="dc">22</td></tr></table></div>
+  <div class="rt-wrap"><table class="rt"><tr><th>When to roll</th><th>Rule</th></tr>
+    <tr><td class="n">Touching Rot</td><td>Once on contact, then at the start of each of their turns while still in contact.</td></tr>
+    <tr><td class="n">Hit by a Rot creature</td><td>Every hit is a save. Each failure is a stack, so several hits before their turn can drop them.</td></tr>
+    <tr><td class="n">Next to a Skulker, Beast or Monstrosity</td><td>Ending a turn within 5 ft (Corroding Presence): necrotic damage and a save.</td></tr>
+    <tr><td class="n">Acid or lightning on the Rot</td><td>Effluent: a Dexterity save first, then a save against the Rot on a failure.</td></tr>
+    <tr><td class="n">A hand in the Quietus Box</td><td>A stack, no save.</td></tr>
+  </table></div>
+</div>
 
 <div class="context-bar">
   <span class="section-label">The Rotten condition</span>
