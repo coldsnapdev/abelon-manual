@@ -3869,7 +3869,7 @@
      {
       "id": "beast-002",
       "name": "Corroding Presence (Trait)",
-      "description": "Any creature that ends its turn within 5 ft. takes [1d6] necrotic damage and must succeed on a DC 14 Constitution save or gain one stack of Rotten."
+      "description": "Any creature that ends its turn within 5 ft. makes a DC 14 Constitution save. On a failure, it takes [1d6] necrotic damage and gains one stack of Rotten. On a success, it takes half as much damage and gains no stack."
      },
      {
       "id": "beast-003",
@@ -3968,7 +3968,7 @@
      {
       "id": "dreg-002",
       "name": "Corroding Presence (Trait)",
-      "description": "Any creature that ends its turn in contact with the Rot Dreg takes 1 necrotic damage and must succeed on a DC 10 Constitution save or gain one stack of Rotten."
+      "description": "Any creature that ends its turn in contact with the Rot Dreg makes a DC 10 Constitution save. On a failure, it takes 1 necrotic damage and gains one stack of Rotten. On a success, nothing happens."
      },
      {
       "id": "dreg-003",
@@ -4086,7 +4086,7 @@
      {
       "id": "monstrosity-009",
       "name": "Corroding Presence (Trait)",
-      "description": "Any creature that ends its turn within 5 ft. takes [2d6] necrotic damage and must succeed on a DC 17 Constitution save or gain one stack of Rotten."
+      "description": "Any creature that ends its turn within 5 ft. makes a DC 17 Constitution save. On a failure, it takes [2d6] necrotic damage and gains one stack of Rotten. On a success, it takes half as much damage and gains no stack."
      },
      {
       "id": "monstrosity-010",
@@ -4191,7 +4191,7 @@
      {
       "id": "skulker-002",
       "name": "Corroding Presence (Trait)",
-      "description": "Any creature that ends its turn within 5 ft. takes [1d4] necrotic damage and must succeed on a DC 12 Constitution save or gain one stack of Rotten."
+      "description": "Any creature that ends its turn within 5 ft. makes a DC 12 Constitution save. On a failure, it takes [1d4] necrotic damage and gains one stack of Rotten. On a success, it takes half as much damage and gains no stack."
      },
      {
       "id": "skulker-003",
