@@ -1,8 +1,8 @@
 {
- "rev": 1796119880526,
+ "rev": 1796821167872,
  "data": {
   "abelonStatus:adhoc-finding-marek": "active",
-  "abelonCurrentState": "{\"scene\": \"act1-catacombs-3\", \"combatGuide\": \"cg-rot-monstrosity\", \"status\": \"Everbloom catacombs, floor 3, party split: Tenok, Danzel and Kal in the left room (struck-out tablet found); Jenok and An on the right stairs, not yet described. Floor 3's Dregs and Skulkers are still to come.\", \"inMotion\": [{\"text\": \"All five Adelina pages are known to the party (Danzel's page 3 went round on Discord)\", \"link\": \"act1-catacombs-3\"}, {\"text\": \"Tenok is attuned to the Quietus Box; An wears the ring, not attuned, warming with depth (floor 4 altar)\", \"link\": \"act1-catacombs-4\"}, {\"text\": \"Kal joined (Kaia); Wren left with 1 Rot stack\", \"link\": \"log-last-recap\"}, {\"text\": \"Left behind: Alric and Coll dead, Oskar framed; Tam and Sioned saw them go\", \"link\": \"log-last-recap\"}, {\"text\": \"Level up after floor 3 and its Rot creatures\"}, {\"text\": \"Next after the catacombs: the road to Crossroads\", \"link\": \"bridge-overview\"}]}",
+  "abelonCurrentState": "{\"scene\": \"act1-catacombs-4\", \"combatGuide\": \"cg-rot-monstrosity\", \"status\": \"Everbloom catacombs, floor 4: all five at the foot of the stairs by the adventurer's body and the Rot-sealed door. An wants to attune the ring here. An and Jenok 1 Rot stack each. Level-up owed (floor 3 done).\", \"inMotion\": [{\"text\": \"Level up now: floor 3 is done\", \"link\": \"log-last-recap\"}, {\"text\": \"An and Jenok 1 Rot stack each; Danzel has Healing Word (unused)\", \"link\": \"ref-rot\"}, {\"text\": \"An wants to attune the ring in the lower hall (design: altar chamber)\", \"link\": \"act1-catacombs-4\"}, {\"text\": \"All pages known, incl. the adventurer's note (found in the floor 3 chest)\", \"link\": \"act1-catacombs-4\"}, {\"text\": \"Two Skulkers shut in a room on floor 3\", \"link\": \"act1-catacombs-3\"}, {\"text\": \"Next after the catacombs: the road to Crossroads\", \"link\": \"bridge-overview\"}]}",
   "abelonStatus:act1-coppervine": "complete",
   "abelonStatus:act1-devrin-pursuit": "failed",
   "abelonStatus:act1-star-raven": "complete",
@@ -27,6 +27,7 @@
   "abelonStatus:act1-everbloom-shrine": "active",
   "abelonStatus:act1-assassination": "complete",
   "abelonStatus:act1-catacombs-2": "complete",
-  "abelonStatus:act1-catacombs-3": "active"
+  "abelonStatus:act1-catacombs-3": "complete",
+  "abelonStatus:act1-catacombs-4": "active"
  }
 }
