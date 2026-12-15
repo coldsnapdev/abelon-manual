@@ -53,6 +53,7 @@
   #incoming .in small{color:var(--ink3);}
   footer{margin-top:2rem;font-size:12px;color:var(--ink3);font-style:italic;text-align:center;}
   @media (max-width:700px){.bar{top:0;}}
+  td.kn{white-space:nowrap;font-size:12px}td.kn .yes{color:#3f7a54;font-weight:600}td.kn .no{color:#8a7a66}
 </style>
 </head>
 <body>
@@ -221,6 +222,8 @@
     <button data-f="all" class="on">All</button>
     <button data-f="check">To check</button>
     <button data-f="noblock">No stat block</button>
+    <button data-f="known">Known</button>
+    <button data-f="unknown">Not known</button>
   </div>
   <button id="add" type="button">+ Add person</button>
   <button id="save" type="button" class="primary" disabled>Save</button>
@@ -231,8 +234,8 @@
 
 <div class="table-wrap">
 <table>
-  <thead><tr><th></th><th>Name</th><th>Also known as</th><th>Gender</th><th>Species</th><th>Stat block</th><th>Role</th></tr></thead>
-  <tbody id="rows"><tr><td colspan="7" class="empty">Loading…</td></tr></tbody>
+  <thead><tr><th></th><th>Name</th><th>Also known as</th><th>Gender</th><th>Species</th><th>Stat block</th><th>Role</th><th title="Set in Owlbear: Reveal name / Hide name">Party knows</th></tr></thead>
+  <tbody id="rows"><tr><td colspan="8" class="empty">Loading…</td></tr></tbody>
 </table>
 </div>
 <p class="count" id="count"></p>
@@ -271,7 +274,7 @@
       document.getElementById('species-list').innerHTML = Array.from(sp).sort().map(function (s) { return '<option value="' + esc(s) + '">'; }).join('');
       render(); loadIncoming();
       if (!token()) say('Read-only: connect this device (badge, bottom right) to save.', 'warn');
-    }).catch(function (e) { rows.innerHTML = '<tr><td colspan="7" class="empty">Couldn\'t load the cast (' + esc(e.message) + ').</td></tr>'; });
+    }).catch(function (e) { rows.innerHTML = '<tr><td colspan="8" class="empty">Couldn\'t load the cast (' + esc(e.message) + ').</td></tr>'; });
   }
 
   function clashes() {
@@ -283,6 +286,8 @@
   function visible(p) {
     if (filter === 'check' && !p.check) return false;
     if (filter === 'noblock' && p.statBlock) return false;
+    if (filter === 'known' && known[p.id] !== true) return false;
+    if (filter === 'unknown' && known[p.id] === true) return false;
     var q = document.getElementById('q').value.trim().toLowerCase();
     if (!q) return true;
     var blk = best.find(function (b) { return b.id === p.statBlock; });
@@ -301,8 +306,9 @@
         '<td><select data-k="gender"><option value=""></option>' + g.map(function (x) { return '<option' + (x === p.gender ? ' selected' : '') + '>' + esc(x) + '</option>'; }).join('') + '</select></td>' +
         '<td><input data-k="species" list="species-list" value="' + esc(p.species || '') + '"></td>' +
         '<td><select data-k="statBlock">' + opts + '</select></td>' +
-        '<td><input data-k="role" value="' + esc(p.role || '') + '" placeholder="who they are"></td></tr>';
-    }).join('') || '<tr><td colspan="7" class="empty">Nobody matches.</td></tr>';
+        '<td><input data-k="role" value="' + esc(p.role || '') + '" placeholder="who they are"></td>' +
+        '<td class="kn">' + (known[p.id] === true ? '<span class="yes">Known</span>' : known[p.id] === false ? '<span class="no">Hidden</span>' : '') + '</td></tr>';
+    }).join('') || '<tr><td colspan="8" class="empty">Nobody matches.</td></tr>';
     var toCheck = data.people.filter(function (p) { return p.check; }).length;
     document.getElementById('count').textContent = data.people.length + ' people · ' + toCheck + ' to check · ' + data.people.filter(function (p) { return !p.statBlock; }).length + ' without a stat block';
     saveBtn.disabled = !dirty.size;
@@ -342,6 +348,11 @@
   // people made in Owlbear ("This is…" → Someone new), or left over from the old Namer:
   // the extension mirrors them to its mailbox; offer each one that isn't in the cast yet
   var EXTRA = 'https://raw.githubusercontent.com/coldsnapdev/owlbear-dicecloud-sync/combat-roster/cast-extra.json';
+  // who the party knows: set in Owlbear (Reveal name / Hide name), mirrored by the extension
+  var KNOWN = 'https://raw.githubusercontent.com/coldsnapdev/owlbear-dicecloud-sync/combat-roster/cast-known.json';
+  var known = {};
+  fetch(KNOWN + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : { people: [] }; })
+    .then(function (j) { (j.people || []).forEach(function (p) { known[p.id] = p.known; }); if (data) render(); }).catch(function () {});
   var incoming = [];
   function loadIncoming() {
     fetch(EXTRA + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : { people: [] }; })
