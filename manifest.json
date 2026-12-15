@@ -527,6 +527,13 @@
    "title": "Day 10: Avelyn's Shrine",
    "category": "bridge",
    "order": 9
+  },
+  {
+   "id": "act2-framework",
+   "file": "Act2_Crossroads_Framework.html",
+   "title": "Act 2: The Framework",
+   "category": "act2",
+   "order": 1
   }
  ],
  "categories": [
@@ -538,6 +545,10 @@
   {
    "id": "bridge",
    "label": "Bridging Act"
+  },
+  {
+   "id": "act2",
+   "label": "Act 2: Crossroads"
   },
   {
    "id": "combat",
