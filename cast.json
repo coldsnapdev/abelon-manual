@@ -236,6 +236,22 @@
    "flags": []
   },
   {
+   "id": "brannoc-moss",
+   "name": "Brannoc Moss",
+   "aka": [
+    "Brannoc"
+   ],
+   "gender": "Male",
+   "species": "Human",
+   "statBlock": "commoner-cr1-8",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Trapper in the woods (Bridging Act, Day 1)",
+   "check": true
+  },
+  {
    "id": "brath",
    "name": "Brath",
    "aka": [],
@@ -719,6 +735,23 @@
    "flags": []
   },
   {
+   "id": "dunstan-reeve",
+   "name": "Dunstan Reeve",
+   "aka": [
+    "Old Dunstan",
+    "Dunstan"
+   ],
+   "gender": "Male",
+   "species": "Human",
+   "statBlock": "commoner-cr1-8",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Ex-carpenter, eldest of the Wolves of the Wending Road (Day 3; Farrowfield Day 6)",
+   "check": true
+  },
+  {
    "id": "durga",
    "name": "Durga",
    "aka": [],
@@ -869,6 +902,22 @@
    "flags": []
   },
   {
+   "id": "fennick-dray",
+   "name": "Fennick Dray",
+   "aka": [
+    "Fennick"
+   ],
+   "gender": "Male",
+   "species": "Human",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Travelling merchant, mule called Accounts (Day 4)",
+   "check": true
+  },
+  {
    "id": "fetch",
    "name": "Fetch",
    "aka": [],
@@ -918,6 +967,22 @@
     "memory"
    ],
    "flags": []
+  },
+  {
+   "id": "garrow-tull",
+   "name": "Garrow Tull",
+   "aka": [
+    "Garrow"
+   ],
+   "gender": "Male",
+   "species": "Human",
+   "statBlock": "commoner-cr1-8",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Self-appointed leader, the Wolves of the Wending Road (Day 3)",
+   "check": true
   },
   {
    "id": "gethin",
@@ -984,6 +1049,22 @@
     "namer"
    ],
    "flags": []
+  },
+  {
+   "id": "hob-fennaway",
+   "name": "Hob Fennaway",
+   "aka": [
+    "Hob"
+   ],
+   "gender": "Male",
+   "species": "Human",
+   "statBlock": "commoner-cr1-4",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "The biggest, the Wolves of the Wending Road (Day 3)",
+   "check": true
   },
   {
    "id": "hollis",
@@ -1349,6 +1430,22 @@
    "flags": []
   },
   {
+   "id": "marla-pell-aster",
+   "name": "Marla Pell-Aster",
+   "aka": [
+    "Marla"
+   ],
+   "gender": "Female",
+   "species": "Human",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Innkeeper, the Plough and Lantern, Farrowfield (Day 6)",
+   "check": true
+  },
+  {
    "id": "marta",
    "name": "Marta",
    "aka": [],
@@ -1359,6 +1456,22 @@
     "manual"
    ],
    "flags": []
+  },
+  {
+   "id": "merrin-coates",
+   "name": "Merrin Coates",
+   "aka": [
+    "Merrin"
+   ],
+   "gender": "Male",
+   "species": "Human",
+   "statBlock": "commoner-cr1-8",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "The worrier, the Wolves of the Wending Road (Day 3)",
+   "check": true
   },
   {
    "id": "merse",
