@@ -441,6 +441,21 @@
    "flags": []
   },
   {
+   "id": "cassian-ruel",
+   "name": "Cassian Ruel",
+   "aka": [
+    "Cassian"
+   ],
+   "gender": "Male",
+   "species": "Tiefling",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Westbound courier at Edran's waystone (Day 2)"
+  },
+  {
    "id": "cebb",
    "name": "Cebb",
    "aka": [],
