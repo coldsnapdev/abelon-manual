@@ -1,5 +1,5 @@
 {
- "rev": 1797885278150,
+ "rev": 1797885280807,
  "data": {
   "abelonStatus:adhoc-finding-marek": "active",
   "abelonCurrentState": "{\"scene\": \"act1-catacombs-4\", \"combatGuide\": \"cg-rot-monstrosity\", \"status\": \"Everbloom catacombs, floor 4 arena: Monstrosity fight paused at the start of round 5 (phase 2, three Skulkers just out). Rot cleared from all. An: Kindling Ring; Jenok: Spark-stone Pendant; Danzel attuning the stole.\", \"inMotion\": [{\"text\": \"Resume round 5: three Skulkers, Monstrosity submerged below half\", \"link\": \"log-last-recap\"}, {\"text\": \"Apply: lightning Effluent, Thunder Fission size, legendary actions only in phase 3\", \"link\": \"cg-rot-monstrosity\"}, {\"text\": \"Rulings: salted weapons have advantage vs Rot; salt unmakes Rot\", \"link\": \"ref-rot\"}, {\"text\": \"The Everbloom choice: petals vs uprooting\", \"link\": \"act1-catacombs-4\"}, {\"text\": \"Danzel's stole attunement still running\", \"link\": \"act1-catacombs-4\"}, {\"text\": \"Out of the catacombs: Otho leaving with Aldous's body\", \"link\": \"bridge-night0\"}, {\"text\": \"Road: Day 1 Brannoc, Day 2 the waystone and Cassian, Night 2 Dregs by the pond\", \"link\": \"bridge-overview\"}]}",
