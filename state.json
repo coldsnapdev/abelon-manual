@@ -1,8 +1,8 @@
 {
- "rev": 1797898383902,
+ "rev": 1797936663834,
  "data": {
   "abelonStatus:adhoc-finding-marek": "active",
-  "abelonCurrentState": "{\"scene\": \"bridge-day1\", \"combatGuide\": \"\", \"status\": \"Out of the Everbloom catacombs before dawn, 28 Saeleth. Monstrosity dead, four petals picked, stole attuned to Danzel. Met Otho leaving with Aldous's body. Act 1 over: heading east to Crossroads; long rest first.\", \"inMotion\": [{\"text\": \"Decide: do picked petals wilt at dawn? (and immunity = next stack only)\", \"link\": \"log-last-recap\"}, {\"text\": \"Long rest, then Day 1: Brannoc in the woods\", \"link\": \"bridge-day1\"}, {\"text\": \"Day 2: the waystone, Ammel's mark, Cassian; Night 2 Dregs by the pond\", \"link\": \"bridge-day2\"}, {\"text\": \"Kal forages for things to sell; Danzel needs a 50gp diamond\", \"link\": \"bridge-overview\"}, {\"text\": \"Rules: lightning Effluent; Rot-dipped weapons still deal normal damage\", \"link\": \"ref-rot\"}]}",
+  "abelonCurrentState": "{\"scene\": \"bridge-day1\", \"combatGuide\": \"\", \"status\": \"Out of the Everbloom catacombs before dawn, 28 Saeleth. Monstrosity dead, four petals picked, stole attuned to Danzel. Met Otho leaving with Aldous's body. Act 1 over: heading east to Crossroads; long rest first.\", \"inMotion\": [{\"text\": \"Long rest, then Day 1: Brannoc in the woods\", \"link\": \"bridge-day1\"}, {\"text\": \"Day 2: the waystone, Ammel's mark, Cassian; Night 2 Dregs by the pond\", \"link\": \"bridge-day2\"}, {\"text\": \"Kal forages for things to sell; Danzel needs a 50gp diamond\", \"link\": \"bridge-overview\"}, {\"text\": \"Rules: lightning always lands (Effluent); Rot-dipped weapons do no net damage\", \"link\": \"ref-rot\"}]}",
   "abelonStatus:act1-coppervine": "complete",
   "abelonStatus:act1-devrin-pursuit": "failed",
   "abelonStatus:act1-star-raven": "complete",
