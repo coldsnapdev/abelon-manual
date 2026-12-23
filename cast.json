@@ -2123,6 +2123,21 @@
    "flags": []
   },
   {
+   "id": "sten-moberg",
+   "name": "Sten Moberg",
+   "aka": [
+    "Sten"
+   ],
+   "gender": "Male",
+   "species": "Human",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Miller, Halvard's father, Farrowfield (Day 6)"
+  },
+  {
    "id": "tam",
    "name": "Tam",
    "aka": [],
