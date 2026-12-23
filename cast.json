@@ -1040,6 +1040,21 @@
    "flags": []
   },
   {
+   "id": "halvard-moberg",
+   "name": "Halvard Moberg",
+   "aka": [
+    "Halvard"
+   ],
+   "gender": "Male",
+   "species": "Human",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Groom-to-be who keeps postponing, Farrowfield (Day 6)"
+  },
+  {
    "id": "harwick",
    "name": "Harwick",
    "aka": [],
@@ -1322,6 +1337,21 @@
     "memory"
    ],
    "flags": []
+  },
+  {
+   "id": "linnea-lund",
+   "name": "Linnea Lund",
+   "aka": [
+    "Linnea"
+   ],
+   "gender": "Female",
+   "species": "Human",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Bride-to-be who keeps postponing, Farrowfield (Day 6)"
   },
   {
    "id": "lotte",
