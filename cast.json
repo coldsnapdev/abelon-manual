@@ -1915,6 +1915,21 @@
    "flags": []
   },
   {
+   "id": "petrus-lindqvist",
+   "name": "Petrus Lindqvist",
+   "aka": [
+    "Petrus"
+   ],
+   "gender": "Male",
+   "species": "Human",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "General store, Farrowfield (Day 6)"
+  },
+  {
    "id": "pol",
    "name": "Pol",
    "aka": [],
