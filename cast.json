@@ -161,6 +161,21 @@
    "flags": []
   },
   {
+   "id": "aurelia-kost",
+   "name": "Aurelia Kost",
+   "aka": [
+    "Aurelia"
+   ],
+   "gender": "Female",
+   "species": "Dragonborn",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Travelling physician, Plough and Lantern (Day 6)"
+  },
+  {
    "id": "bael",
    "name": "Bael",
    "aka": [],
@@ -1378,6 +1393,21 @@
    "flags": []
   },
   {
+   "id": "lucan-ardell",
+   "name": "Lucan Ardell",
+   "aka": [
+    "Lucan"
+   ],
+   "gender": "Male",
+   "species": "Elf",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Elf heading west from the conclave (Day 6)"
+  },
+  {
    "id": "mabli",
    "name": "Mabli",
    "aka": [],
@@ -1756,6 +1786,21 @@
    "flags": []
   },
   {
+   "id": "ottilie-holm",
+   "name": "Ottilie Holm",
+   "aka": [
+    "Ottilie"
+   ],
+   "gender": "Female",
+   "species": "Human",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Vaelseer at the Plough and Lantern, Farrowfield (Day 6)"
+  },
+  {
    "id": "owen-mereth",
    "name": "Owen Mereth",
    "aka": [
@@ -1921,6 +1966,21 @@
     "manual"
    ],
    "flags": []
+  },
+  {
+   "id": "quill-tamberlane",
+   "name": "Quill Tamberlane",
+   "aka": [
+    "Quill"
+   ],
+   "gender": "Non-binary",
+   "species": "Gnome",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Tinker and letter-writer, Plough and Lantern (Day 6)"
   },
   {
    "id": "quillon",
@@ -2167,6 +2227,21 @@
    "flags": []
   },
   {
+   "id": "tansy-underbough",
+   "name": "Tansy Underbough",
+   "aka": [
+    "Tansy"
+   ],
+   "gender": "Female",
+   "species": "Halfling",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Carter who used to run the Crossroads road (Day 6)"
+  },
+  {
    "id": "tav",
    "name": "Tav",
    "aka": [],
@@ -2248,6 +2323,21 @@
    "flags": []
   },
   {
+   "id": "torvald-esk",
+   "name": "Torvald Esk",
+   "aka": [
+    "Torvald"
+   ],
+   "gender": "Male",
+   "species": "Dwarf",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Retired stonemason, Plough and Lantern regular (Day 6)"
+  },
+  {
    "id": "tudur",
    "name": "Tudur",
    "aka": [],
@@ -2270,6 +2360,21 @@
     "memory"
    ],
    "flags": []
+  },
+  {
+   "id": "ulf-hallam",
+   "name": "Ulf Hallam",
+   "aka": [
+    "Ulf"
+   ],
+   "gender": "Male",
+   "species": "Half-orc",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Granary foreman who stopped turning up (Day 6)"
   },
   {
    "id": "ulla",
