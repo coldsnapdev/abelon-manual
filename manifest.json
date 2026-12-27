@@ -534,6 +534,13 @@
    "title": "Act 2: The Framework",
    "category": "act2",
    "order": 1
+  },
+  {
+   "id": "act2-paths",
+   "file": "Act2_Crossroads_Paths.html",
+   "title": "Act 2: The Three Paths",
+   "category": "act2",
+   "order": 1
   }
  ],
  "categories": [
