@@ -541,6 +541,13 @@
    "title": "Act 2: The Three Paths",
    "category": "act2",
    "order": 1
+  },
+  {
+   "id": "act2-arrival",
+   "file": "Act2_Crossroads_Arrival.html",
+   "title": "Act 2: Arrival in Crossroads",
+   "category": "act2",
+   "order": 2
   }
  ],
  "categories": [

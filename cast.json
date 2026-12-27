@@ -2374,7 +2374,8 @@
    "sources": [
     "memory"
    ],
-   "flags": []
+   "flags": [],
+   "role": "Leader of the Lamplighters, Crossroads (Act 2)"
   },
   {
    "id": "ulf-hallam",
@@ -2493,6 +2494,37 @@
     "namer"
    ],
    "flags": []
+  },
+  {
+   "id": "edda-thorsby",
+   "name": "Edda Thorsby",
+   "aka": [
+    "Edda",
+    "the chancellor"
+   ],
+   "gender": "Female",
+   "species": "Human",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Chancellor of Crossroads (Act 2)"
+  },
+  {
+   "id": "signe-brandt",
+   "name": "Signe Brandt",
+   "aka": [
+    "Signe"
+   ],
+   "gender": "Female",
+   "species": "Human",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Keeper of the Fingerpost inn, Crossroads (Act 2)"
   }
  ]
 }
