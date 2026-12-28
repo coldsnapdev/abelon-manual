@@ -2525,6 +2525,21 @@
    ],
    "flags": [],
    "role": "Keeper of the Fingerpost inn, Crossroads (Act 2)"
+  },
+  {
+   "id": "aksel-lindqvist",
+   "name": "Aksel Lindqvist",
+   "aka": [
+    "Aksel"
+   ],
+   "gender": "Male",
+   "species": "Human",
+   "statBlock": "commoner-cr0",
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Lamplighter in Crossroads; Petrus's son (Day 6 letter)"
   }
  ]
 }
