@@ -2540,6 +2540,21 @@
    ],
    "flags": [],
    "role": "Lamplighter in Crossroads; Petrus's son (Day 6 letter)"
+  },
+  {
+   "id": "isandre-varenne",
+   "name": "Isandre Varenne",
+   "aka": [
+    "Isandre"
+   ],
+   "gender": "Female",
+   "species": "Elf",
+   "statBlock": null,
+   "sources": [
+    "manual"
+   ],
+   "flags": [],
+   "role": "Speaks for the elves who keep the Athenaeum, Crossroads (Act 2)"
   }
  ]
 }
